@@ -9,7 +9,7 @@ Here's what I've got now
     x = Needs authentication
     [ ] GET /places
     [ ] GET /places/:time
-    [x] POST /places
+    [x] POST /place
 
 ## Future
 
