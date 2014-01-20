@@ -21,6 +21,6 @@ Here's what I'm thinking for the future
     [ ] GET /places?minparty={integer}
     [ ] GET /places?maxparty={integer}
     [ ] GET /place/:id
-    [x] POST /places
+    [x] POST /place
     [x] PUT /place/:id
     [x] DELETE /place/:id
