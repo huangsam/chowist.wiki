@@ -11,5 +11,5 @@ This is our tech stack:
 
 Check out documentation here:
 
-- [Data Model](Data-Model)
-- [REST API](REST-API)
+- [Data Model](https://github.com/huangsam/ciscochef/wiki/Data-Model)
+- [REST API](https://github.com/huangsam/ciscochef/wiki/REST-API)
