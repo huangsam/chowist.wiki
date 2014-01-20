@@ -9,6 +9,7 @@ Here's what I've got now
     x = Needs authentication
     [ ] GET /places
     [ ] GET /places/:time
+    [x] POST /places
 
 ## Future
 
@@ -20,6 +21,6 @@ Here's what I'm thinking for the future
     [ ] GET /places?minparty={integer}
     [ ] GET /places?maxparty={integer}
     [ ] GET /place/:id
-    [x] POST /place
+    [x] POST /places
     [x] PUT /place/:id
     [x] DELETE /place/:id
