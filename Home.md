@@ -11,5 +11,6 @@ This is our tech stack:
 
 Check out documentation here:
 
+- [App Layout](https://github.com/huangsam/ciscochef/wiki/App-Layout)
 - [Data Model](https://github.com/huangsam/ciscochef/wiki/Data-Model)
 - [REST API](https://github.com/huangsam/ciscochef/wiki/REST-API)
