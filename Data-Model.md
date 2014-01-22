@@ -10,7 +10,8 @@ Here's what I got now:
         :address String
         :lat Float
         :long Float
-        :party String
+        :minparty Integer
+        :maxparty Integer
         :minutes Integer
         :yelp String
 
