@@ -4,7 +4,7 @@ This is meant to show the objects that we store in our database. Our current dat
 
 ## Current
 
-Here's what I got now:
+Here's what I got now
 
     place
         :address String
@@ -13,37 +13,6 @@ Here's what I got now:
         :minparty Integer
         :maxparty Integer
         :minutes Integer
+        :rating Float
+        :snippet_text String
         :yelp String
-
-## Future
-
-Here's what I'm thinking of for the future
-
-    place
-        :address String
-        :lat Float
-        :long Float
-        :maxparty Integer
-        :minparty Integer
-        :minutes Integer
-        :yelp String
-
-Here are some things I have not implemented yet
-
-    user
-        :email String
-        :name String
-        :phone String
-        :events Array
-        :permissions Integer
-    chat
-        :name String
-        :users Array
-    event
-        :capacity Integer
-        :end Time
-        :size Integer
-        :start Time
-        :users Array
-        chat
-        place
