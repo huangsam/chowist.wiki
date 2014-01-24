@@ -5,6 +5,7 @@ This is meant to show the interactions between clients and our application. This
 Here's what I've got now
 
     GET /api/places - Selects all places
-    GET /api/places?time=:time - Selects places under :time minutes
+    GET /api/places?time=:time - Selects places that take :time minutes or under to eat
     GET /api/places?min=:min - Selects places with a party size of at least :min
     GET /api/places?max=:max - Selects places with a party size of at most :max
+    GET /api/places?rating=:rating Selects places with a score of at least :rating
