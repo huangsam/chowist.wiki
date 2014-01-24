@@ -1,5 +1,3 @@
-# Intro
-
 This is meant to show the interactions between clients and our application. This is a work in progress and probably progresses as fast as the [Data Model](Data-Model) section.
 
 Here's what I've got now
