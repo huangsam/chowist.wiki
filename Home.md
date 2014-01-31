@@ -13,5 +13,5 @@ This is our tech stack:
 Check out documentation here:
 
 - [Data Model](https://github.com/huangsam/ciscochef/wiki/Data-Model)
-- [Feature Requests]https://github.com/huangsam/ciscochef/wiki/Feature-Requests)
+- [Feature Requests](https://github.com/huangsam/ciscochef/wiki/Feature-Requests)
 - [REST API](https://github.com/huangsam/ciscochef/wiki/REST-API)
