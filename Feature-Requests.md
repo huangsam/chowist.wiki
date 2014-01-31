@@ -1,5 +1,6 @@
 - Cisco voting
-- More filter criteria
-- Survey approval
-- AMER theater availability
-- Postgres conversion
+- Covering Cisco's North American theater
+- More filter criteria (i.e. cuisine type, sub location like Sunnyvale, Santa Clara, etc)
+- Mongoid ORM mapper
+- Random select button
+- Survey/entry link so peers enter in restaurant name and feedback
