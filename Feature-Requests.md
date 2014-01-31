@@ -1,6 +1,7 @@
-- Cisco voting
 - Covering Cisco's North American theater
-- More filter criteria (i.e. cuisine type, sub location like Sunnyvale, Santa Clara, etc)
+- Filter criteria (i.e. cuisine type, sub location like Sunnyvale, Santa Clara, etc)
+- Filtering UI/UX (i.e. sliders, buttons)
 - Mongoid ORM mapper
 - Random select button
 - Survey/entry link so peers enter in restaurant name and feedback
+- Voting system for places using Cisco emails
