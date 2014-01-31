@@ -8,10 +8,10 @@ This is our tech stack:
 - [MongoHQ](http://www.mongohq.com/home) - MongoDB as a Service
 - [New Relic](http://newrelic.com/) - App Monitoring
 - [PaperTrail](https://papertrailapp.com/) - Logging Service
-- [Sinatra](http://www.sinatrarb.com/) - Webapp DSL
+- [Ruby on Rails](http://rubyonrails.org/) - Open-source web framework
 
 Check out documentation here:
 
-- [App Layout](https://github.com/huangsam/ciscochef/wiki/App-Layout)
 - [Data Model](https://github.com/huangsam/ciscochef/wiki/Data-Model)
+- [Feature Requests]https://github.com/huangsam/ciscochef/wiki/Feature-Requests)
 - [REST API](https://github.com/huangsam/ciscochef/wiki/REST-API)
