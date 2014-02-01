@@ -1,4 +1,4 @@
-A lot of these requests are open-ended by nature. As such, I listed some concerns and questions below the feature one that a person would implement. Hopefully, these concerns/questions will drive the collaborator to do amazing things!
+A lot of these requests are open-ended by nature. As such, I listed some concerns and questions below the feature that a person would implement. These concerns/questions were created in the hopes of driving the collaborator to implement a feature well!
 
 - Covering sub-locations within Cisco's North American theater (i.e. CA, TX, NC, etc)
     - How will they be covered?
