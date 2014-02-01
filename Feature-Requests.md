@@ -24,7 +24,7 @@ The expectation is that you will implement a feature and submit a Pull Request s
     - Is a [SPA](http://en.wikipedia.org/wiki/Single-page_application) like [AngularJS](http://angularjs.org/) needed?
     - Do we need to use [Bootstrap](http://getbootstrap.com/) instead?
 - [Mongoid](http://mongoid.org/en/mongoid/) ORM mapper (BACK-END)
-    - Do we need hard-coded production values for `mongoid.yml`?
+    - Necessary setup [here](http://support.mongohq.com/tutorials/rails-4-mongoid-heroku.html) and [there](http://gorails.com/blog/rails-4-0-with-mongodb-and-mongoid) - but where will the model classes go?
     - How does our current [data model](https://github.com/huangsam/ciscochef/wiki/Data-Model) fare?
     - What should our future data model eventually be?
     - Do we need users in the application? Identify pros and cons of adding users.
