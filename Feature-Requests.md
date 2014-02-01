@@ -1,29 +1,29 @@
 A lot of these requests are open-ended by nature. As such, I listed some concerns and questions below the feature that a person would implement. These concerns/questions were created in the hopes of driving the collaborator to implement a feature well!
 
-- Covering all states within Cisco's North American theater (i.e. CA, TX, NC, etc)
+- Covering all states within Cisco's North American theater *(Open-ended)*
     - How will they be covered?
     - Identify [locations](http://www.cisco.com/web/siteassets/contacts/offices/us.html) first?
-- Filter backend
+- Filter processing *(Back-end)*
     - Dealing with AJAX and/or back-end calls?
     - Need to remove REST API endpoints?
     - Should the backend trigger map animations?
-- Filter criteria
-    - Does cuisine type sound like something good?
-    - Sub-locations like Sunnyvale, Santa Clara, etc?
-    - Any more that come up in your mind?
-- Filter UI/UX (i.e. sliders, buttons, etc)
+- Filter criteria *(Back-end)*
+    - Should we add `cuisine_type`?
+    - Should we add `sub-locations` like Sunnyvale, Santa Clara, etc?
+    - Any more criteria in mind?
+- Filter UI/UX *(Front-end)*
     - Can we use [forms](http://foundation.zurb.com/docs/components/forms.html) as filters?
     - Should we use [sub-nav](http://foundation.zurb.com/docs/components/subnav.html) as filters?
     - Can we do a **Random** button? What should it [look like](http://foundation.zurb.com/docs/components/buttons.html)?
-- [Mongoid](http://mongoid.org/en/mongoid/) ORM mapper
+- [Mongoid](http://mongoid.org/en/mongoid/) ORM mapper *(Back-end)*
     - Do we need hard-coded production values for `mongoid.yml`?
     - How does our current [data model](https://github.com/huangsam/ciscochef/wiki/Data-Model) fare?
     - What should our future data model be?
     - Do we need users in the application? If so, how will we implement the user data?
-- Survey/entry link so peers enter in restaurant name and feedback
+- Survey/entry link so peers enter in restaurant name and feedback *(Open-ended)*
     - Host inside the app?
     - Separate webpage? Navigation bar needed? If so, do we need 
     - Interact with [Google Forms](http://www.google.com/google-d-s/createforms.html)?
-- Voting system for places using Cisco emails
+- Voting system for places using Cisco emails *(Open-ended)*
     - Do we need it at all?
     - What is the business value of a voting system?
