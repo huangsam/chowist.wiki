@@ -1,6 +1,6 @@
-- Covering Cisco's North American theater
+- Covering sub-locations within Cisco's North American theater (i.e. CA, TX, NC, etc)
 - Filter criteria (i.e. cuisine type, sub location like Sunnyvale, Santa Clara, etc)
-- Filtering UI/UX (i.e. sliders, buttons)
+- Filtering UI/UX (i.e. sliders, buttons, etc)
 - Mongoid ORM mapper
 - Random select button
 - Survey/entry link so peers enter in restaurant name and feedback
