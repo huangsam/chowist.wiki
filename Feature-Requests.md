@@ -1,4 +1,4 @@
-A lot of these requests are open-ended by nature. As such, I listed some concerns and questions below the feature that a person would implement. These concerns/questions were created in the hopes of driving the collaborator to implement a feature well!
+A lot of these requests are open-ended by nature. I listed some concerns and questions below each feature in the hopes of driving a collaborator to implement quality features! Feel free to make up some of your own concerns and questions.
 
 > Success is not final, failure is not fatal: it is the courage to continue that counts.
 > *Winston Churchill*
