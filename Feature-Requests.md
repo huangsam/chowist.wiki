@@ -27,7 +27,7 @@ The expectation is that you will implement a feature and submit a Pull Request s
     - Do we need hard-coded production values for `mongoid.yml`?
     - How does our current [data model](https://github.com/huangsam/ciscochef/wiki/Data-Model) fare?
     - What should our future data model eventually be?
-    - Do we need users in the application? If so, how will we implement the user data?
+    - Do we need users in the application? Identify pros and cons of adding users.
 - Survey/entry link so peers enter in restaurant name and feedback (OPEN-ENDED)
     - Host inside the app? Maybe deploying a [Sinatra app](http://www.sinatrarb.com/) inside the Rails app..
     - Separate webpage? What should the content be?
