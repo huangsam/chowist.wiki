@@ -11,7 +11,10 @@ A lot of these requests are open-ended by nature. As such, I listed some concern
     - Sliders as a graphical way to implement filters.
     - Will the AJAX call have to be changed? Perhaps ApplicationHelper can do some heavy-lifting.
 - Mongoid ORM mapper
-    - `mongoid.yml` might be difficult - do we need hard-coded production values?
+    - Do we need hard-coded production values for `mongoid.yml`?
+    - What is our future data model? Is it sufficient for future features? What is needed?
+    - Do we need extra entities besides places?
+    - How will we implement the idea of a user?
 - Random select button
     - What filters should it consider?
     - Should it execute an animation on the map?
