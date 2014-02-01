@@ -22,8 +22,9 @@ A lot of these requests are open-ended by nature. As such, I listed some concern
     - What should our future data model eventually be?
     - Do we need users in the application? If so, how will we implement the user data?
 - Survey/entry link so peers enter in restaurant name and feedback (OPEN-ENDED)
-    - Host inside the app?
-    - Separate webpage? Navigation bar needed? If so, do we need 
+    - Host inside the app? Maybe deploying a [Sinatra app](http://www.sinatrarb.com/) inside the Rails app..
+    - Separate webpage? What should the content be?
+    - Is a navigation bar needed? [To-bar](http://foundation.zurb.com/docs/components/topbar.html), [Side-nav](http://foundation.zurb.com/docs/components/sidenav.html) or something else?
     - Interact with [Google Forms](http://www.google.com/google-d-s/createforms.html)?
 - Voting system for places using Cisco emails (OPEN-ENDED)
     - Do we need it at all?
