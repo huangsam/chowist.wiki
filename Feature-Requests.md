@@ -1,26 +1,29 @@
 A lot of these requests are open-ended by nature. As such, I listed some concerns and questions below the feature that a person would implement. These concerns/questions were created in the hopes of driving the collaborator to implement a feature well!
 
-- Covering sub-locations within Cisco's North American theater (i.e. CA, TX, NC, etc)
+- Covering all states within Cisco's North American theater (i.e. CA, TX, NC, etc)
     - How will they be covered?
-    - Use a survey?
-    - Get locations around the Cisco homepage first?
+    - Identify [locations](http://www.cisco.com/web/siteassets/contacts/offices/us.html) first?
+- Filter backend
+    - Dealing with AJAX and/or back-end calls?
+    - Need to remove REST API endpoints?
+    - Should the backend trigger map animations?
 - Filter criteria
     - Does cuisine type sound like something good?
     - Sub-locations like Sunnyvale, Santa Clara, etc?
-- Filtering UI/UX (i.e. sliders, buttons, etc)
-    - Sliders as a graphical way to implement filters.
-    - Will the AJAX call have to be changed? Perhaps ApplicationHelper can do some heavy-lifting.
-- Mongoid ORM mapper
+    - Any more that come up in your mind?
+- Filter UI/UX (i.e. sliders, buttons, etc)
+    - Can we use [forms](http://foundation.zurb.com/docs/components/forms.html) as filters?
+    - Should we use [sub-nav](http://foundation.zurb.com/docs/components/subnav.html) as filters?
+    - Can we do a **Random** button? What should it [look like](http://foundation.zurb.com/docs/components/buttons.html)?
+- [Mongoid](http://mongoid.org/en/mongoid/) ORM mapper
     - Do we need hard-coded production values for `mongoid.yml`?
-    - What is our future data model? Is it sufficient for future features? What is needed?
-    - Do we need extra entities besides places?
-    - How will we implement the idea of a user?
-- Random select button
-    - What filters should it consider?
-    - Should it execute an animation on the map?
-    - What should it look like?
+    - How does our current [data model](https://github.com/huangsam/ciscochef/wiki/Data-Model) fare?
+    - What should our future data model be?
+    - Do we need users in the application? If so, how will we implement the user data?
 - Survey/entry link so peers enter in restaurant name and feedback
-    - Should it be hosted in the app or shared along as email?
+    - Host inside the app?
+    - Separate webpage? Navigation bar needed? If so, do we need 
+    - Interact with [Google Forms](http://www.google.com/google-d-s/createforms.html)?
 - Voting system for places using Cisco emails
     - Do we need it at all?
     - What is the business value of a voting system?
