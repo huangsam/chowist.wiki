@@ -5,8 +5,9 @@ A lot of these requests are open-ended by nature. I listed some concerns and que
 
 The expectation is that you will implement a feature and submit a Pull Request so that I will either approve or reject for merging - good-ole' code reviews! Feel free to contact me when you have questions.
 
-- Covering all states within Cisco's North American theater (OPEN-ENDED)
+- Covering states within Cisco's North American theater (OPEN-ENDED)
     - How will they be covered?
+    - Should we just do California?
     - Identify [locations](http://www.cisco.com/web/siteassets/contacts/offices/us.html) first?
 - Filter processing (BACK-END)
     - Dealing with AJAX and/or backend calls?
