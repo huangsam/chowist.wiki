@@ -1,9 +1,11 @@
+A lot of these requests are open-ended by nature. As such, I listed some concerns and questions below the feature one that a person would implement. Hopefully, these concerns/questions will drive the collaborator to do amazing things!
+
 - Covering sub-locations within Cisco's North American theater (i.e. CA, TX, NC, etc)
     - How will they be covered?
     - Use a survey?
     - Get locations around the Cisco homepage first?
 - Filter criteria
-    - Cuisine type?
+    - Does cuisine type sound like something good?
     - Sub-locations like Sunnyvale, Santa Clara, etc?
 - Filtering UI/UX (i.e. sliders, buttons, etc)
     - Sliders as a graphical way to implement filters.
