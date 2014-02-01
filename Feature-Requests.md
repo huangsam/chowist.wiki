@@ -1,7 +1,21 @@
 - Covering sub-locations within Cisco's North American theater (i.e. CA, TX, NC, etc)
-- Filter criteria (i.e. cuisine type, sub location like Sunnyvale, Santa Clara, etc)
+    - How will they be covered?
+    - Use a survey?
+    - Get locations around the Cisco homepage first?
+- Filter criteria
+    - Cuisine type?
+    - Sub-locations like Sunnyvale, Santa Clara, etc?
 - Filtering UI/UX (i.e. sliders, buttons, etc)
+    - Sliders as a graphical way to implement filters.
+    - Will the AJAX call have to be changed? Perhaps ApplicationHelper can do some heavy-lifting.
 - Mongoid ORM mapper
+    - `mongoid.yml` might be difficult - do we need hard-coded production values?
 - Random select button
+    - What filters should it consider?
+    - Should it execute an animation on the map?
+    - What should it look like?
 - Survey/entry link so peers enter in restaurant name and feedback
+    - Should it be hosted in the app or shared along as email?
 - Voting system for places using Cisco emails
+    - Do we need it at all?
+    - What is the business value of a voting system?
