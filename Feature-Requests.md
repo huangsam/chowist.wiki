@@ -15,7 +15,7 @@ A lot of these requests are open-ended by nature. As such, I listed some concern
     - Can we use [forms](http://foundation.zurb.com/docs/components/forms.html) as filters?
     - Should we use [sub-nav](http://foundation.zurb.com/docs/components/subnav.html) as filters?
     - Can we do a **Random** button? What should it [look like](http://foundation.zurb.com/docs/components/buttons.html)?
-    - Is [AngularJS](http://angularjs.org/) needed for UI?
+    - Is a [SPA](http://en.wikipedia.org/wiki/Single-page_application) like [AngularJS](http://angularjs.org/) needed?
 - [Mongoid](http://mongoid.org/en/mongoid/) ORM mapper (BACK-END)
     - Do we need hard-coded production values for `mongoid.yml`?
     - How does our current [data model](https://github.com/huangsam/ciscochef/wiki/Data-Model) fare?
