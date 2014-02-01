@@ -3,7 +3,7 @@ A lot of these requests are open-ended by nature. I listed some concerns and que
 > Success is not final, failure is not fatal: it is the courage to continue that counts.
 > *Winston Churchill*
 
-The expectation is that you will implement a feature and submit a Pull Request so that I will either approve or reject for merging - good-ole' code reviews! Feel free to contact me when you have questions.
+We are using the [forking workflow](https://www.atlassian.com/git/workflows#!workflow-forking) for this GitHub project. Thus, contributors are expected to submit PRs (pull requests) of implemented features that I either approve or reject.
 
 - Covering states within Cisco's North American theater (OPEN-ENDED)
     - How will they be covered?
