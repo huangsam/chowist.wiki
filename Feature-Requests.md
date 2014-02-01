@@ -1,9 +1,9 @@
-A lot of these requests are open-ended by nature. I listed some concerns and questions below each feature in the hopes of driving a collaborator to implement quality features! My sub-points are certainly not exhaustive - feel free to make concerns and questions for yourself.
+A lot of these requests are open-ended by nature. I listed some concerns and questions below each feature in the hopes of driving a collaborator to implement quality features! My sub-points are certainly not exhaustive - feel free to make concerns and questions for yourself. We are using the [forking workflow](https://www.atlassian.com/git/workflows#!workflow-forking) for this GitHub project. Thus, contributors are expected to submit PRs (pull requests) of implemented features that I either approve or reject. Don't be discouraged if your PR is rejected!
 
 > Success is not final, failure is not fatal: it is the courage to continue that counts.
 > *Winston Churchill*
 
-We are using the [forking workflow](https://www.atlassian.com/git/workflows#!workflow-forking) for this GitHub project. Thus, contributors are expected to submit PRs (pull requests) of implemented features that I either approve or reject.
+Shown below is a list of features that have not been fully implemented:
 
 - Covering states within Cisco's North American theater (OPEN-ENDED)
     - How will they be covered?
