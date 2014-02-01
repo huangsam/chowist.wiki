@@ -5,7 +5,7 @@ A lot of these requests are open-ended by nature. As such, I listed some concern
     - Identify [locations](http://www.cisco.com/web/siteassets/contacts/offices/us.html) first?
 - Filter processing (BACK-END)
     - Dealing with AJAX and/or backend calls?
-    - Need to remove REST API endpoints?
+    - Need to remove [REST API](https://github.com/huangsam/ciscochef/wiki/REST-API) endpoints?
     - Should the backend trigger map animations?
 - Filter criteria (BACK-END)
     - Should we add `cuisine_type`?
