@@ -7,3 +7,4 @@ Here's what I've got now
     GET /api/places?min=:min - Selects places with a party size of at least :min (integer)
     GET /api/places?max=:max - Selects places with a party size of at most :max (integer)
     GET /api/places?rating=:rating - Selects places with a score of at least :rating (float)
+    GET /api/places?category=:category - Selects places that have a specific :category (string)
