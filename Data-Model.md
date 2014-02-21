@@ -4,6 +4,7 @@ Here's what I got now
 
     place
         :address String
+        :categories Array (String)
         :lat Float
         :long Float
         :minparty Integer
