@@ -11,7 +11,7 @@ Shown below is a list of features that have not been fully implemented:
     - Should we just do California?
     - Which [locations](http://www.cisco.com/web/siteassets/contacts/offices/us.html) to cover?
 - Filter processing (BACK-END)
-    - AJAX call to [REST API](https://github.com/huangsam/ciscochef/wiki/REST-API) endpoints or raw backend calls?
+    - [REST API](https://github.com/huangsam/ciscochef/wiki/REST-API) backend calls or controller callbacks?
     - How will map animations be triggered, if any?
 - Filter UI/UX (FRONT-END)
     - Can we use [forms](http://foundation.zurb.com/docs/components/forms.html) as filters?
@@ -21,10 +21,8 @@ Shown below is a list of features that have not been fully implemented:
     - Using [icon fonts](http://zurb.com/playground/foundation-icon-fonts-3) instead of tweaking .svg files.
     - Is a [SPA](http://en.wikipedia.org/wiki/Single-page_application) like [AngularJS](http://angularjs.org/) needed?
 - [Mongoid](http://mongoid.org/en/mongoid/) ORM mapper (BACK-END)
-    - Do we need it at all?
-    - Necessary setup [here](http://support.mongohq.com/tutorials/rails-4-mongoid-heroku.html) and [there](http://gorails.com/blog/rails-4-0-with-mongodb-and-mongoid) - but where will the model classes go?
-    - How does our current [data model](https://github.com/huangsam/ciscochef/wiki/Data-Model) fare?
-    - What should our future data model eventually be?
+    - Is it convenient to use?
+    - Necessary setup [here](http://support.mongohq.com/tutorials/rails-4-mongoid-heroku.html)
 - Users (OPEN-ENDED)
     - Do we need users in the application? Identify pros and cons of adding users.
     - Should we have a voting system for places using Cisco emails?
