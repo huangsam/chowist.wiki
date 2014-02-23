@@ -1,19 +1,27 @@
 We are using the [forking workflow](https://www.atlassian.com/git/workflows#!workflow-forking) for this project. Shown below is a list of features that have not been fully implemented:
 
-- Covering Cisco's North American theater (OPEN-ENDED)
-    - Should we just do California?
-    - Which [locations](http://www.cisco.com/web/siteassets/contacts/offices/us.html) to cover?
-- Filter processing (BACK-END)
-    - [REST API](https://github.com/huangsam/ciscochef/wiki/REST-API) backend calls or controller callbacks?
-    - How will map animations be triggered, if any?
-- Filter UI/UX (FRONT-END)
+## Front-End Requests
+
+- Filter UI/UX
     - Should we use [forms](http://foundation.zurb.com/docs/components/forms.html) and [sub-nav](http://foundation.zurb.com/docs/components/subnav.html) as filters?
     - Should we do a **Random** [button](http://foundation.zurb.com/docs/components/buttons.html)?
-- General UI/UX (FRONT-END)
+- General UI/UX
     - Using [icon fonts](http://zurb.com/playground/foundation-icon-fonts-3) instead of tweaking .svg files.
     - Is a [SPA](http://en.wikipedia.org/wiki/Single-page_application) like [AngularJS](http://angularjs.org/) needed?
-- ORM mapper (BACK-END)
+
+## Back-End Requests
+
+- Filter processing
+    - [REST API](https://github.com/huangsam/ciscochef/wiki/REST-API) backend calls or controller callbacks?
+    - How will map animations be triggered, if any?
+- ORM mapper
     - Most `mongoid` tutorials just do [scaffolding](http://support.mongohq.com/tutorials/rails-4-mongoid-heroku.html)...are there any real-world applications of `mongoid` on GitHub?
-- Users (OPEN-ENDED)
+
+## Open-Ended Requests
+
+- Covering Cisco North America
+    - Should we just do California?
+    - Which [locations](http://www.cisco.com/web/siteassets/contacts/offices/us.html) to cover?
+- Users
     - Do we need users in the application? Identify pros and cons of adding users.
     - Should we have a voting system for places using Cisco emails?
