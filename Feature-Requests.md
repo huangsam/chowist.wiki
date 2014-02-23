@@ -1,4 +1,4 @@
-Note: We are using the [forking workflow](https://www.atlassian.com/git/workflows#!workflow-forking) for this project. Contributors are expected to submit pull requests that address features of their liking.
+Note: We use the [forking workflow](https://www.atlassian.com/git/workflows#!workflow-forking) for this project, so contributors should submit pull requests to support these features.
 
 ## Front-End
 
