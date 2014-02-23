@@ -1,6 +1,6 @@
-We are using the [forking workflow](https://www.atlassian.com/git/workflows#!workflow-forking) for this project. Shown below is a list of features that are currently being considered:
+Note: We are using the [forking workflow](https://www.atlassian.com/git/workflows#!workflow-forking) for this project. Contributors are expected to submit pull requests that address features of their liking.
 
-### Front-End Requests
+## Front-End
 
 - Filter UI/UX
     - Should we use [forms](http://foundation.zurb.com/docs/components/forms.html) and [sub-nav](http://foundation.zurb.com/docs/components/subnav.html) as filters?
@@ -9,7 +9,7 @@ We are using the [forking workflow](https://www.atlassian.com/git/workflows#!wor
     - Using [icon fonts](http://zurb.com/playground/foundation-icon-fonts-3) instead of tweaking .svg files.
     - Is a [SPA](http://en.wikipedia.org/wiki/Single-page_application) like [AngularJS](http://angularjs.org/) needed?
 
-### Back-End Requests
+## Back-End
 
 - Filter processing
     - [REST API](https://github.com/huangsam/ciscochef/wiki/REST-API) backend calls or controller callbacks?
@@ -17,7 +17,7 @@ We are using the [forking workflow](https://www.atlassian.com/git/workflows#!wor
 - ORM mapper
     - Most `mongoid` tutorials just do [scaffolding](http://support.mongohq.com/tutorials/rails-4-mongoid-heroku.html)...are there any real-world applications of `mongoid` on GitHub?
 
-### Open-Ended Requests
+## Open-Ended
 
 - Covering Cisco North America
     - Should we just do California?
