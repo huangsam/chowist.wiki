@@ -8,16 +8,11 @@ We are using the [forking workflow](https://www.atlassian.com/git/workflows#!wor
 Shown below is a list of features that have not been fully implemented:
 
 - Covering Cisco's North American theater (OPEN-ENDED)
-    - How will they be covered?
     - Should we just do California?
     - Which [locations](http://www.cisco.com/web/siteassets/contacts/offices/us.html) to cover?
 - Filter processing (BACK-END)
-    - Dealing with AJAX or backend calls?
-    - Need to remove [REST API](https://github.com/huangsam/ciscochef/wiki/REST-API) endpoints?
-    - Should the backend trigger map animations?
-- Filter criteria (BACK-END)
-    - Should we add `sub-locations` like Sunnyvale, Santa Clara, etc?
-    - Any more criteria in mind?
+    - AJAX call to [REST API](https://github.com/huangsam/ciscochef/wiki/REST-API) endpoints or raw backend calls?
+    - How will map animations be triggered, if any?
 - Filter UI/UX (FRONT-END)
     - Can we use [forms](http://foundation.zurb.com/docs/components/forms.html) as filters?
     - Should we use [sub-nav](http://foundation.zurb.com/docs/components/subnav.html) as filters?
@@ -30,7 +25,6 @@ Shown below is a list of features that have not been fully implemented:
     - Necessary setup [here](http://support.mongohq.com/tutorials/rails-4-mongoid-heroku.html) and [there](http://gorails.com/blog/rails-4-0-with-mongodb-and-mongoid) - but where will the model classes go?
     - How does our current [data model](https://github.com/huangsam/ciscochef/wiki/Data-Model) fare?
     - What should our future data model eventually be?
+- Users (OPEN-ENDED)
     - Do we need users in the application? Identify pros and cons of adding users.
-- Voting system for places using Cisco emails (OPEN-ENDED)
-    - Do we need it at all?
-    - What is the business value of a voting system?
+    - Should we have a voting system for places using Cisco emails?
