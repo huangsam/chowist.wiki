@@ -1,6 +1,4 @@
-We are using the [forking workflow](https://www.atlassian.com/git/workflows#!workflow-forking) for this GitHub project. Thus, outside contributors are expected to submit pull requests of implemented features.
-
-Shown below is a list of features that have not been fully implemented:
+We are using the [forking workflow](https://www.atlassian.com/git/workflows#!workflow-forking) for this project. Shown below is a list of features that have not been fully implemented:
 
 - Covering Cisco's North American theater (OPEN-ENDED)
     - Should we just do California?
