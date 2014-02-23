@@ -1,4 +1,4 @@
-We are using the [forking workflow](https://www.atlassian.com/git/workflows#!workflow-forking) for this project. Shown below is a list of features that have not been fully implemented:
+We are using the [forking workflow](https://www.atlassian.com/git/workflows#!workflow-forking) for this project. Shown below is a list of features that are currently being considered:
 
 ### Front-End Requests
 
