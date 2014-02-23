@@ -1,9 +1,9 @@
-We are using the [forking workflow](https://www.atlassian.com/git/workflows#!workflow-forking) for this GitHub project. Thus, contributors are expected to submit PRs (pull requests) of implemented features that I either approve or reject. Don't be discouraged if your PR is rejected!
+We are using the [forking workflow](https://www.atlassian.com/git/workflows#!workflow-forking) for this GitHub project. Thus, contributors are expected to submit pull requests of implemented features. Don't be discouraged if yours is rejected!
 
 > Success is not final, failure is not fatal: it is the courage to continue that counts.
 > *Winston Churchill*
 
-Shown below is a list of features that have not been fully implemented. A lot of these requests are open-ended by nature. I listed some concerns and questions below each feature in the hopes of driving a collaborator to implement quality features.
+Shown below is a list of features that have not been fully implemented:
 
 - Covering Cisco's North American theater (OPEN-ENDED)
     - Should we just do California?
