@@ -1,7 +1,4 @@
-We are using the [forking workflow](https://www.atlassian.com/git/workflows#!workflow-forking) for this GitHub project. Thus, contributors are expected to submit pull requests of implemented features. Don't be discouraged if yours is rejected!
-
-> Success is not final, failure is not fatal: it is the courage to continue that counts.
-> *Winston Churchill*
+We are using the [forking workflow](https://www.atlassian.com/git/workflows#!workflow-forking) for this GitHub project. Thus, contributors are expected to submit pull requests of implemented features.
 
 Shown below is a list of features that have not been fully implemented:
 
