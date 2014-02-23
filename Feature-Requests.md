@@ -25,7 +25,6 @@ Shown below is a list of features that have not been fully implemented:
 - General UI/UX
     - Using [icon fonts](http://zurb.com/playground/foundation-icon-fonts-3) instead of tweaking .svg files.
     - Is a [SPA](http://en.wikipedia.org/wiki/Single-page_application) like [AngularJS](http://angularjs.org/) needed?
-    - Do we need to use [Bootstrap](http://getbootstrap.com/) instead?
 - [Mongoid](http://mongoid.org/en/mongoid/) ORM mapper (BACK-END)
     - Do we need it at all?
     - Necessary setup [here](http://support.mongohq.com/tutorials/rails-4-mongoid-heroku.html) and [there](http://gorails.com/blog/rails-4-0-with-mongodb-and-mongoid) - but where will the model classes go?
