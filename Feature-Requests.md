@@ -14,9 +14,8 @@ Shown below is a list of features that have not been fully implemented:
     - [REST API](https://github.com/huangsam/ciscochef/wiki/REST-API) backend calls or controller callbacks?
     - How will map animations be triggered, if any?
 - Filter UI/UX (FRONT-END)
-    - Can we use [forms](http://foundation.zurb.com/docs/components/forms.html) as filters?
-    - Should we use [sub-nav](http://foundation.zurb.com/docs/components/subnav.html) as filters?
-    - Can we do a **Random** button? What should it [look like](http://foundation.zurb.com/docs/components/buttons.html)?
+    - Should we use [forms](http://foundation.zurb.com/docs/components/forms.html) and [sub-nav](http://foundation.zurb.com/docs/components/subnav.html) as filters?
+    - Should we do a **Random** [button](http://foundation.zurb.com/docs/components/buttons.html)?
 - General UI/UX (FRONT-END)
     - Using [icon fonts](http://zurb.com/playground/foundation-icon-fonts-3) instead of tweaking .svg files.
     - Is a [SPA](http://en.wikipedia.org/wiki/Single-page_application) like [AngularJS](http://angularjs.org/) needed?
