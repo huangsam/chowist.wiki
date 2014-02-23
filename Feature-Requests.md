@@ -7,16 +7,15 @@ We are using the [forking workflow](https://www.atlassian.com/git/workflows#!wor
 
 Shown below is a list of features that have not been fully implemented:
 
-- Covering states within Cisco's North American theater (OPEN-ENDED)
+- Covering Cisco's North American theater (OPEN-ENDED)
     - How will they be covered?
     - Should we just do California?
-    - Identify [locations](http://www.cisco.com/web/siteassets/contacts/offices/us.html) first?
+    - Which [locations](http://www.cisco.com/web/siteassets/contacts/offices/us.html) to cover?
 - Filter processing (BACK-END)
-    - Dealing with AJAX and/or backend calls?
+    - Dealing with AJAX or backend calls?
     - Need to remove [REST API](https://github.com/huangsam/ciscochef/wiki/REST-API) endpoints?
     - Should the backend trigger map animations?
 - Filter criteria (BACK-END)
-    - Should we add `cuisine_type`?
     - Should we add `sub-locations` like Sunnyvale, Santa Clara, etc?
     - Any more criteria in mind?
 - Filter UI/UX (FRONT-END)
@@ -28,15 +27,11 @@ Shown below is a list of features that have not been fully implemented:
     - Is a [SPA](http://en.wikipedia.org/wiki/Single-page_application) like [AngularJS](http://angularjs.org/) needed?
     - Do we need to use [Bootstrap](http://getbootstrap.com/) instead?
 - [Mongoid](http://mongoid.org/en/mongoid/) ORM mapper (BACK-END)
+    - Do we need it at all?
     - Necessary setup [here](http://support.mongohq.com/tutorials/rails-4-mongoid-heroku.html) and [there](http://gorails.com/blog/rails-4-0-with-mongodb-and-mongoid) - but where will the model classes go?
     - How does our current [data model](https://github.com/huangsam/ciscochef/wiki/Data-Model) fare?
     - What should our future data model eventually be?
     - Do we need users in the application? Identify pros and cons of adding users.
-- Survey/entry link so peers enter in restaurant name and feedback (OPEN-ENDED)
-    - Host inside the app? Maybe deploying a [Sinatra app](http://www.sinatrarb.com/) inside the Rails app..
-    - Separate webpage? What should the content be?
-    - Is a navigation bar needed? [To-bar](http://foundation.zurb.com/docs/components/topbar.html), [Side-nav](http://foundation.zurb.com/docs/components/sidenav.html) or something else?
-    - Interact with [Google Forms](http://www.google.com/google-d-s/createforms.html)?
 - Voting system for places using Cisco emails (OPEN-ENDED)
     - Do we need it at all?
     - What is the business value of a voting system?
