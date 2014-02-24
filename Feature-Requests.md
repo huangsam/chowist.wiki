@@ -17,7 +17,7 @@ Note: The [forking workflow](https://www.atlassian.com/git/workflows#!workflow-f
 - ORM mapper
     - Most `mongoid` tutorials just do [scaffolding](http://support.mongohq.com/tutorials/rails-4-mongoid-heroku.html)...are there any real-world applications of `mongoid` on GitHub?
 
-### Open ended
+### Strategy
 
 - Covering Cisco North America
     - Should we just do California?
