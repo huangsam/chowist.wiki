@@ -3,7 +3,7 @@ Our tech stack is comprised of front-end, back-end and service components.
 Here is a list of our front-end components:
 
 - [Foundation](http://foundation.zurb.com) - Responsive Front-End Framework
-- [Google Maps API](https://developers.google.com/maps/) - The native version of Google Maps services
+- [jQuery](http://jquery.com/) - Feature-rich Javascript library
 
 Here is a list of our back-end components:
 
@@ -18,3 +18,5 @@ Here is a list of our service components:
 - [MongoHQ](http://www.mongohq.com/home) - MongoDB as a Service
 - [New Relic](http://newrelic.com/) - App Monitoring
 - [PaperTrail](https://papertrailapp.com/) - Logging Service
+- [Google Maps API](https://developers.google.com/maps/) - Google Maps data endpoint
+- [Yelp API](http://www.yelp.com/developers/documentation) - Yelp data endpoint
