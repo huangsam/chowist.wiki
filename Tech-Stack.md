@@ -7,8 +7,8 @@ Here is a list of our front-end components:
 
 Here is a list of our back-end components:
 
-- [Fig](http://www.fig.sh) - Docker development environments
 - [Docker](https://www.docker.com) - Distributed applications platform
+- [Fig](http://www.fig.sh) - Docker development environments
 - [Ruby on Rails](http://rubyonrails.org/) - Open-source web framework
 - [Vagrant](https://www.vagrantup.com) - Personal hypervisor
 
