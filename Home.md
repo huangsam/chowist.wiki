@@ -1,7 +1,7 @@
-Welcome to the ciscochef wiki!
+Welcome to the chowist wiki!
 
 Check out documentation here:
 
-- [Data Model](https://github.com/huangsam/ciscochef/wiki/Data-Model)
-- [REST API](https://github.com/huangsam/ciscochef/wiki/REST-API)
-- [Tech Stack](https://github.com/huangsam/ciscochef/wiki/Tech-Stack)
+- [Data Model](https://github.com/huangsam/chowist/wiki/Data-Model)
+- [REST API](https://github.com/huangsam/chowist/wiki/REST-API)
+- [Tech Stack](https://github.com/huangsam/chowist/wiki/Tech-Stack)
