@@ -1,7 +1,6 @@
 Welcome to the chowist wiki!
 
-Check out documentation here:
+Here is a list of our service components:
 
-- [Data Model](https://github.com/huangsam/chowist/wiki/Data-Model)
-- [REST API](https://github.com/huangsam/chowist/wiki/REST-API)
-- [Tech Stack](https://github.com/huangsam/chowist/wiki/Tech-Stack)
+- [Google Maps API](https://developers.google.com/maps/) - Google Maps data endpoint
+- [Yelp API](http://www.yelp.com/developers/documentation) - Yelp data endpoint
