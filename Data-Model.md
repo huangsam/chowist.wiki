@@ -4,17 +4,17 @@ Here's what I got now:
 
 Place Model
 
-- Address: VARCHAR(256)
-- Latitude: LONG
-- Longitude: LONG
-- MinParty: INT
-- MaxParty: INT
-- Minutes: INT
-- YelpLink: VARCHAR(256)
-- Metadata: JSON
+- Address: `VARCHAR(256)`
+- Latitude: `LONG`
+- Longitude: `LONG`
+- MinParty: `INT`
+- MaxParty: `INT`
+- Minutes: `INT`
+- YelpLink: `VARCHAR(256)`
+- Metadata: `JSON`
 
 Rating Model
 
-- Snippet: TEXT
-- Stars: INT
-- Place: FOREIGN_KEY
+- Snippet: `TEXT`
+- Stars: `INT`
+- Place: `FOREIGN_KEY`
